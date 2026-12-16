@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Painel Administrativo</title>
+
+    <link rel="stylesheet" href="admin.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <h1>Painel da Imobiliária</h1>
+
+    <button onclick="logout()">
+        Sair
+    </button>
+
+</header>
+
+<main>
+
+    <div class="container">
+
+        <h2>Cadastrar Imóvel</h2>
+
+        <form id="cadastro">
+
+            <label>Título</label>
+            <input type="text" id="titulo" required>
+
+            <label>Tipo</label>
+
+            <select id="tipo">
+
+                <option>Venda</option>
+
+                <option>Locação</option>
+
+            </select>
+
+            <label>Preço</label>
+            <input type="text" id="preco">
+
+            <label>Cidade</label>
+            <input type="text" id="cidade">
+
+            <label>Bairro</label>
+            <input type="text" id="bairro">
+
+            <label>Área do Terreno (m²)</label>
+            <input type="number" id="terreno">
+
+            <label>Área Construída (m²)</label>
+            <input type="number" id="construida">
+
+            <label>Quartos</label>
+            <input type="number" id="quartos">
+
+            <label>Banheiros</label>
+            <input type="number" id="banheiros">
+
+            <label>Garagem</label>
+            <input type="number" id="garagem">
+
+            <label>Descrição</label>
+
+            <textarea
+                id="descricao"
+                rows="6">
+            </textarea>
+
+            <label>Fotos</label>
+
+            <input
+                type="file"
+                id="fotos"
+                multiple
+                accept="image/*">
+
+            <label>
+
+                <input
+                    type="checkbox"
+                    id="destaque">
+
+                Imóvel em destaque
+
+            </label>
+
+            <button type="submit">
+
+                Salvar Imóvel
+
+            </button>
+
+        </form>
+
+    </div>
+
+</main>
+
+<script src="admin.js"></script>
+
+</body>
+
+</html>
